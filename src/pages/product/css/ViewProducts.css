@@ -1,0 +1,153 @@
+/* Page */
+.vp-page {
+  background: #f4f6fb;
+  min-height: 100vh;
+  padding: 30px 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Title */
+.vp-title {
+  text-align: center;
+  margin: 20px 0 30px;
+  font-size: 26px;
+  font-weight: 600;
+  color: #222;
+}
+
+/* Grid Layout */
+.vp-grid {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+/* Card */
+.vp-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 15px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.25s ease;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  border: 1px solid #eef1f6;
+  overflow: hidden;
+}
+
+/* Hover Effect */
+.vp-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+/* Image */
+.vp-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  background: #f9fbff;
+  /* border-radius: 10px;
+  padding: 10px; */
+  border: 1px solid #e6eaf0;
+}
+
+/* Body */
+.vp-card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  margin-top: 10px;
+}
+
+/* Product Name */
+.vp-card-body h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 5px;
+
+  /* Prevent long text overflow */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Category */
+.vp-category {
+  font-size: 12px;
+  color: #007bff;
+  background: #eaf2ff;
+  padding: 3px 10px;
+  border-radius: 20px;
+  display: inline-block;
+  margin-bottom: 6px;
+  width: fit-content;
+}
+
+/* Price */
+.vp-price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #007bff;
+  margin: 5px 0;
+}
+
+/* Vendor */
+.vp-vendor {
+  font-size: 13px;
+  color: #777;
+}
+
+/* Status */
+.vp-status {
+  font-size: 12px;
+  font-weight: 500;
+  margin-top: 6px;
+}
+
+/* Status colors */
+.vp-status.available {
+  color: #28a745;
+}
+
+.vp-status.outofstock {
+  color: #dc3545;
+}
+
+/* 🔥 Wishlist Button Alignment Fix */
+.vp-card-body > *:last-child {
+  margin-top: auto; /* pushes button to bottom */
+}
+
+/* Wishlist Button Styling */
+.vp-card-body button {
+  margin-top: 10px;
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+  background: #007bff;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.vp-card-body button:hover {
+  background: #0056d2;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .vp-grid {
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  }
+
+  .vp-card img {
+    height: 140px;
+  }
+}

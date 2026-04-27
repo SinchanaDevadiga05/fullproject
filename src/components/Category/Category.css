@@ -1,0 +1,43 @@
+.cat-wrapper {
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+  gap: 30px;
+  padding: 15px 20px;
+  margin: 0 auto 20px auto; 
+  max-width: 900px;          
+  background: white;
+  border-radius: 12px;
+}
+
+.cat-card {
+  min-width: 120px;
+  text-align: center;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 12px;
+  transition: 0.2s;
+  border: 1px solid transparent;
+}
+
+.cat-card img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 8px;
+}
+
+.cat-card span {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.cat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.cat-card.active {
+  border: 2px solid #111;
+  background: #f9f9f9;
+}

@@ -1,0 +1,268 @@
+/* Page */
+.pd-page {
+  background-color: #f4f6fb;
+  min-height: 100vh;
+  padding: 30px 20px;
+}
+
+/* SEARCH BAR FIX */
+.pd-search {
+  max-width: 900px;
+  margin: 0 auto 20px auto;
+}
+
+/* Card */
+.pd-card {
+  max-width: 900px;
+  margin: auto;
+  background: #ffffff;
+  border-radius: 14px;
+  display: flex;
+  gap: 30px;
+  padding: 25px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  align-items: center;
+}
+
+/* Image */
+.pd-card img {
+  width: 280px;
+  height: 280px;
+  object-fit: contain;
+  background: #f9fbff;
+  border-radius: 10px;
+  border: 1px solid #e0e6ef;
+  padding: 10px;
+}
+
+/* Info */
+.pd-info {
+  flex: 1;
+}
+
+/* Title */
+.pd-info h2 {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+/* Category */
+.pd-category {
+  background: #eaf2ff;
+  color: #007bff;
+  padding: 5px 12px;
+  border-radius: 20px;
+  display: inline-block;
+  font-size: 12px;
+  margin: 10px 0;
+}
+
+/* Price */
+.pd-price {
+  font-size: 22px;
+  font-weight: bold;
+  color: #007bff;
+}
+
+/* Status */
+.pd-status {
+  color: green;
+  margin-top: 5px;
+}
+
+/* Actions */
+.pd-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+/* Input */
+.pd-actions input {
+  width: 55px;
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* Buttons */
+.btn-buy {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-buy:hover {
+  background: #218838;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .pd-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .pd-actions {
+    justify-content: center;
+  }
+}
+/* Actions Row */
+.pd-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+/* Quantity */
+.pd-actions input {
+  width: 60px;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* Buy Now (fixed size) */
+.btn-buy {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.btn-buy:hover {
+  background: #218838;
+}
+
+/* 🔥 THIS IS THE MAGIC */
+.wishlist-wrapper {
+  flex: 1; /* take remaining space */
+}
+
+/* Make Wishlist button stretch fully */
+.wishlist-wrapper button {
+  width: 100%;
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 0;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.wishlist-wrapper button:hover {
+  background: #0056d2;
+}
+.pd-page {
+  padding: 2rem;
+  background: #f5f6fa;
+}
+
+.pd-card {
+  display: flex;
+  gap: 30px;
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+}
+
+.pd-card img {
+  width: 320px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.pd-info {
+  flex: 1;
+}
+
+.pd-info h2 {
+  margin-bottom: 10px;
+}
+
+.pd-price {
+  font-size: 22px;
+  font-weight: bold;
+  color: #2ecc71;
+  margin: 10px 0;
+}
+
+.pd-category {
+  color: #666;
+}
+
+.pd-vendor {
+  color: #888;
+  font-size: 14px;
+}
+
+.pd-status {
+  display: inline-block;
+  margin: 10px 0;
+  padding: 4px 10px;
+  background: #eafaf1;
+  color: #27ae60;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+/* ✅ ACTIONS LAYOUT */
+.pd-actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* Quantity → 5% */
+.pd-qty {
+  width: 5%;
+  min-width: 50px;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+/* Common button */
+.btn {
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+/* Add to Cart → 45% */
+.btn-cart {
+  width: 45%;
+  background: #3498db;
+  color: white;
+}
+
+.btn-cart:hover {
+  background: #2980b9;
+}
+
+/* Buy Now → 50% */
+.btn-buy {
+  width: 50%;
+  background: #111;
+  color: white;
+}
+
+.btn-buy:hover {
+  background: #333;
+}
